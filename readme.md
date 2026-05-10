@@ -1,6 +1,6 @@
 # BankSystem
 
-Ein professionelles deutsches Bank- und Wirtschaftssystem für Minecraft mit CoinsEngine-Integration, Krediten, Inflation, Steuern, Festgeld, Bonität und Discord-Wirtschaftslogs.
+Ein professionelles Bank- und Wirtschaftssystem für Minecraft mit CoinsEngine-Integration, Krediten, Inflation, Steuern, Festgeld, Bonität und Discord-Wirtschaftslogs.
 
 ---
 
